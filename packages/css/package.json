@@ -1,0 +1,23 @@
+{
+  "name": "@stackglow/css",
+  "version": "0.1.0",
+  "type": "module",
+  "main": "./src/styles.css",
+  "style": "./src/styles.css",
+  "exports": {
+    ".": "./src/styles.css",
+    "./styles.css": "./src/styles.css"
+  },
+  "files": ["src"],
+  "scripts": {
+    "build": "tsc --noEmit",
+    "dev": "tsc --noEmit --watch",
+    "lint": "tsc --noEmit",
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@stackglow/tokens": "workspace:*"
+  }
+}
+

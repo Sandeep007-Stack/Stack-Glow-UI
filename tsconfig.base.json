@@ -1,0 +1,26 @@
+{
+  "compilerOptions": {
+    "target": "ES2020",
+    "module": "ESNext",
+    "lib": ["ES2020", "DOM", "DOM.Iterable"],
+    "jsx": "react-jsx",
+    "moduleResolution": "Bundler",
+    "resolveJsonModule": true,
+    "allowSyntheticDefaultImports": true,
+    "esModuleInterop": true,
+    "strict": true,
+    "declaration": true,
+    "declarationMap": true,
+    "sourceMap": true,
+    "skipLibCheck": true,
+    "baseUrl": ".",
+    "paths": {
+      "@stackglow/tokens": ["packages/tokens/src"],
+      "@stackglow/css": ["packages/css/src"],
+      "@stackglow/react": ["packages/react/src"],
+      "@stackglow/icons": ["packages/icons/src"],
+      "@stackglow/next": ["packages/next/src"]
+    }
+  }
+}
+

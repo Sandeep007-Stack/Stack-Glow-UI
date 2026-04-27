@@ -1,0 +1,30 @@
+{
+  "name": "@stackglow/angular",
+  "version": "0.1.0",
+  "type": "module",
+  "main": "./dist/index.js",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./src/public-api.ts",
+      "import": "./src/public-api.ts",
+      "default": "./src/public-api.ts"
+    }
+  },
+  "files": ["dist"],
+  "scripts": {
+    "build": "tsup src/public-api.ts --format esm,cjs --dts",
+    "dev": "tsup src/public-api.ts --format esm,cjs --dts --watch",
+    "lint": "tsc --noEmit -p tsconfig.json",
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit -p tsconfig.json"
+  },
+  "peerDependencies": {
+    "@angular/common": "^19.0.0",
+    "@angular/core": "^19.0.0"
+  },
+  "dependencies": {
+    "@stackglow/css": "workspace:*"
+  }
+}

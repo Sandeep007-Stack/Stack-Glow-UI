@@ -1,0 +1,9 @@
+import "../packages/css/src/styles.css";
+
+const preview = {
+  parameters: {
+    layout: "centered"
+  }
+};
+
+export default preview;
